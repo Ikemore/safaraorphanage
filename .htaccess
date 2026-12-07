@@ -1,0 +1,6 @@
+RewriteEngine On
+RewriteRule ^\.env(?:\.example)?$ - [F,L,NC]
+RewriteRule ^admin(?:/|$) - [L]
+RewriteRule ^$ public/ [L]
+RewriteCond %{REQUEST_URI} !^/public/ [NC]
+RewriteRule ^(.*)$ public/$1 [L]

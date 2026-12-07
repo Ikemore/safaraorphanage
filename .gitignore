@@ -1,0 +1,37 @@
+# Environment and secret configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+
+# Runtime and generated files
+storage/
+public/uploads/
+*.log
+*.sqlite
+*.db
+
+# Dependencies and build artifacts
+vendor/
+node_modules/
+.next/
+dist/
+build/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Archives and backups
+*.zip
+*.tar
+*.tar.gz
+*.sql.gz
+*.bak

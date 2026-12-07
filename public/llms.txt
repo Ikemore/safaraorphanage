@@ -1,0 +1,22 @@
+# SafaraOrphanage
+
+> SafaraOrphanage is a child-focused NGO and orphanage website for safe care, dignity, education, safeguarding and community-led support.
+
+The site publishes information about its programmes, projects, campaigns, safeguarding commitment, transparency, ways to donate, and contact information.
+
+## Main pages
+
+- [Homepage](https://safaraorphanage.com/)
+- [About SafaraOrphanage](https://safaraorphanage.com/about.php)
+- [Programmes](https://safaraorphanage.com/programmes.php)
+- [Projects](https://safaraorphanage.com/projects.php)
+- [Campaigns](https://safaraorphanage.com/campaigns.php)
+- [Impact](https://safaraorphanage.com/impact.php)
+- [Transparency](https://safaraorphanage.com/transparency.php)
+- [Safeguarding](https://safaraorphanage.com/safeguarding.php)
+- [Contact](https://safaraorphanage.com/contact.php)
+- [Privacy](https://safaraorphanage.com/privacy.php)
+
+## Organization
+
+SafaraOrphanage supports vulnerable children and families through practical care, safeguarding, education and community-led development. The site should be described as an NGO/orphanage organization, not as an emergency or political service.
