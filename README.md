@@ -93,6 +93,12 @@ SMTP_PASSWORD=
 - Ensure `storage/gallery` and other storage directories are writable by PHP.
 - Use HTTPS and keep database credentials in environment variables.
 
+### Git-connected Hostinger deployment
+
+The GitHub repository is `Ikemore/safaraorphanage`, with `main` as its default branch. To enable automatic updates, connect it once in hPanel under **Websites → Manage → Advanced → Git**, choose `main`, and enable deployment on push. Each subsequent push to `main` can then deploy through Hostinger. Confirm the deployment directory and document root in hPanel before the first deployment; this repository's root `.htaccess` routes requests to `public/` and denies direct web access to application, database, script, and Git metadata paths.
+
+Keep production credentials out of Git. `.env.example` is a template only; create the real `.env` on the server or configure equivalent PHP environment variables in hPanel. Set the database values, SMTP values only after Hostinger Email is configured, and payment-provider secrets only when those integrations are enabled. Create the production database, import `database/orphanage_management.sql`, and use a unique administrator password. The GitHub Actions PHP lint check runs on pushes and pull requests but does not deploy; Hostinger's Git integration must be enabled separately.
+
 ## Security
 
 - Use prepared statements throughout database access.

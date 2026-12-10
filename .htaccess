@@ -1,5 +1,6 @@
 RewriteEngine On
-RewriteRule ^\.env(?:\.example)?$ - [F,L,NC]
+RewriteRule ^(?:app|database|scripts|storage|vendor|\.git|\.hostinger)(?:/|$) - [F,L,NC]
+RewriteRule ^(?:\.env(?:\..*)?|\.gitignore|composer\.(?:json|lock)|README\.md)$ - [F,L,NC]
 RewriteRule ^admin(?:/|$) - [L]
 RewriteRule ^$ public/ [L]
 RewriteCond %{REQUEST_URI} !^/public/ [NC]
